@@ -1,0 +1,9 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-02-20 18:12:53 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

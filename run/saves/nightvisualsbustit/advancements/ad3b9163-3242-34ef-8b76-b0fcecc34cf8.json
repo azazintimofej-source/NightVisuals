@@ -1,0 +1,15 @@
+{
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-04-27 15:27:06 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-04-27 15:27:06 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

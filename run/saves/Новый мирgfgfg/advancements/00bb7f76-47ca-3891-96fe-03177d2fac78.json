@@ -1,0 +1,15 @@
+{
+  "minecraft:recipes/redstone/tnt": {
+    "criteria": {
+      "has_gunpowder": "2026-04-23 11:01:20 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-04-23 11:01:21 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

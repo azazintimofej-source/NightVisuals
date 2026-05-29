@@ -1,0 +1,9 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:savanna_plateau": "2026-04-10 23:13:48 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

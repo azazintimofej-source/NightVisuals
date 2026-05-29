@@ -1,0 +1,11 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-03-05 11:13:39 +0200",
+      "minecraft:beach": "2026-03-05 11:15:04 +0200",
+      "minecraft:river": "2026-03-05 11:14:28 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

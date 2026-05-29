@@ -1,0 +1,29 @@
+{
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-02-20 17:54:19 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
+    "criteria": {
+      "has_porkchop": "2026-02-20 17:54:19 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop": {
+    "criteria": {
+      "has_porkchop": "2026-02-20 17:54:19 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert_hills": "2026-02-20 17:55:39 +0200",
+      "minecraft:desert": "2026-02-20 17:54:57 +0200",
+      "minecraft:plains": "2026-02-20 17:54:19 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

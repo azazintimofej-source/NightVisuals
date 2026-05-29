@@ -1,0 +1,9 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:wooded_hills": "2026-04-21 12:13:18 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

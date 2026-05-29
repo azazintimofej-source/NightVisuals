@@ -1,0 +1,9 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-04-16 13:11:20 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

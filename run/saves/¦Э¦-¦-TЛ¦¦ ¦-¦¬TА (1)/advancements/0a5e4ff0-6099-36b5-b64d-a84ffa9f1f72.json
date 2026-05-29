@@ -1,0 +1,10 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert_hills": "2026-03-05 11:21:29 +0200",
+      "minecraft:desert": "2026-03-05 11:20:42 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

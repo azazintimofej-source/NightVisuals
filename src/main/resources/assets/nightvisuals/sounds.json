@@ -1,0 +1,20 @@
+{
+  "bell": {
+    "sounds": [ "nightvisuals:bell" ]
+  },
+  "bonk": {
+    "sounds": [ "nightvisuals:bonk" ]
+  },
+  "bubble": {
+    "sounds": [ "nightvisuals:bubble" ]
+  },
+  "hit1": {
+    "sounds": [ "nightvisuals:hit1" ]
+  },
+  "hit2": {
+    "sounds": [ "nightvisuals:hit2" ]
+  },
+  "pop": {
+    "sounds": [ "nightvisuals:pop" ]
+  }
+}

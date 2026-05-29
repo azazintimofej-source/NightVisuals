@@ -1,0 +1,16 @@
+{
+  "minecraft:recipes/misc/mojang_banner_pattern": {
+    "criteria": {
+      "has_enchanted_golden_apple": "2026-01-17 18:20:53 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:savanna": "2026-01-17 18:21:30 +0200",
+      "minecraft:plains": "2026-01-17 18:20:53 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

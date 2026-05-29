@@ -1,0 +1,17 @@
+{
+  "minecraft:recipes/food/cake": {
+    "criteria": {
+      "has_egg": "2026-04-12 12:16:17 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:savanna_plateau": "2026-04-12 12:11:33 +0300",
+      "minecraft:river": "2026-04-12 12:18:09 +0300",
+      "minecraft:savanna": "2026-04-12 12:18:00 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

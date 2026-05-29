@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "nightvisuals",
+  "version": "1.0",
+  "name": "NightVisuals",
+  "description": "",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "client": ["fun.nightvisuals.client.Main"]
+  },
+  "mixins": [
+    "nightvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "fabric": "*",
+    "minecraft": "1.21.4"
+  }
+}

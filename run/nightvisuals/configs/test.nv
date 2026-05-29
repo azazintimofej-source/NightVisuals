@@ -1,0 +1,250 @@
+{
+  "modules": {
+    "FullBright": {
+      "enabled": true,
+      "key": 0,
+      "settings": {}
+    },
+    "Zoom": {
+      "enabled": true,
+      "key": 0,
+      "settings": {}
+    },
+    "AutoSprint": {
+      "enabled": true,
+      "key": 0,
+      "settings": {}
+    },
+    "ItemScroller": {
+      "enabled": true,
+      "key": 0,
+      "settings": {}
+    },
+    "ArrayList": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Размер": 0.9
+      }
+    },
+    "ArmorHUD": {
+      "enabled": true,
+      "key": 0,
+      "settings": {}
+    },
+    "TargetHUD": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Иконка": "2D",
+        "Размер": 0.8
+      }
+    },
+    "Trails": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Цвет": -16711786
+      }
+    },
+    "Potions": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Размер": 0.8
+      }
+    },
+    "Watermark": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Размер": 0.7
+      }
+    },
+    "Aspect Ratio": {
+      "enabled": false,
+      "key": 0,
+      "settings": {
+        "Пресеты": "16:9",
+        "Значение": 1.2
+      }
+    },
+    "ClientColor": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Theme": "Dark",
+        "Цвет": -14575885
+      }
+    },
+    "ItemPhysics": {
+      "enabled": true,
+      "key": 0,
+      "settings": {}
+    },
+    "ChinaHat": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Цвет линии": -16711786
+      }
+    },
+    "Swing Animation": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Тип": "Наклон",
+        "Скорость": 8.0,
+        "Сила": 5.0,
+        "Размер": 1.0
+      }
+    },
+    "TargetESP": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Режим": "Trails",
+        "Цвет": -16711681,
+        "Скорость": 3.0,
+        "Радиус": 1.2,
+        "Толщина": 0.05
+      }
+    },
+    "HitParticles": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Фигура": "Square",
+        "Количество": 20.0,
+        "Цвет": -16711681,
+        "Размер": 0.15,
+        "Время жизни": 1000.0
+      }
+    },
+    "JumpCircles": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Цвет": -1,
+        "Макс. Радиус": 1.0,
+        "Время жизни": 1000.0
+      }
+    },
+    "Crosshair": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Тип": "Плюсик",
+        "Динамический": false,
+        "Скорость динамики   ": 5.0,
+        "Цвет при наводке": true,
+        "Цвет": -16711681,
+        "Радиус": 1.5,
+        "Толщина": 0.8,
+        "Отступ": 0.4
+      }
+    },
+    "Predictions": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Стрелы": true,
+        "Жемчуг Эндера": true,
+        "Трезубцы": true,
+        "Зелья": true,
+        "Снежки/Яйца": true,
+        "Цвет линии": -16711786
+      }
+    },
+    "AutoRespawn": {
+      "enabled": true,
+      "key": 0,
+      "settings": {}
+    },
+    "Cooldowns": {
+      "enabled": true,
+      "key": 0,
+      "settings": {}
+    },
+    "HotKeys": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Размер": 0.7
+      }
+    },
+    "GuiParticles": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Тип": "Circles",
+        "Количество": 250.0
+      }
+    },
+    "NoRender": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Без огня": true,
+        "Без тумана": true,
+        "Без тряски камеры": true,
+        "Без тыквы": true,
+        "Без эффекта тотема": true,
+        "Без эффекта портала": true,
+        "Без боссбара": false,
+        "Без скорборда": false
+      }
+    },
+    "Optimization": {
+      "enabled": true,
+      "key": 0,
+      "settings": {
+        "Без частиц": true,
+        "Без облаков": true,
+        "Без теней сущностей": true
+      }
+    },
+    "SelfTime": {
+      "enabled": false,
+      "key": 0,
+      "settings": {
+        "Time Mode": "Day",
+        "Custom Time": 12000.0
+      }
+    },
+    "SelfWeather": {
+      "enabled": false,
+      "key": 0,
+      "settings": {
+        "Mode": "Clear",
+        "Intensity": 1.0
+      }
+    }
+  },
+  "hud_elements": {
+    "Watermark": {
+      "x": 7,
+      "y": 7
+    },
+    "ArrayList": {
+      "x": 678,
+      "y": 4
+    },
+    "TargetHud": {
+      "x": 352,
+      "y": 212
+    },
+    "Potions": {
+      "x": 150,
+      "y": 208
+    },
+    "ArmorHud": {
+      "x": 355,
+      "y": 329
+    },
+    "HotKeys": {
+      "x": 198,
+      "y": 141
+    }
+  }
+}

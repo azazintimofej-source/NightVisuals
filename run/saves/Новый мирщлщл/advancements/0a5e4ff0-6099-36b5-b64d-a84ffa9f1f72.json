@@ -1,0 +1,10 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:river": "2026-03-21 02:56:23 +0200",
+      "minecraft:swamp": "2026-03-21 02:51:13 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 2586
+}

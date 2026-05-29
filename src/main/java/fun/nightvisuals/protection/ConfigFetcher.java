@@ -43,6 +43,7 @@ public class ConfigFetcher {
         cachedConfig.addProperty("swingAnimation", true);
         cachedConfig.addProperty("zoom", true);
         cachedConfig.addProperty("chinaHat", true);
+        cachedConfig.addProperty("accessories", true);
         cachedConfig.addProperty("guiParticles", true);
         cachedConfig.addProperty("hitColor", true);
         cachedConfig.addProperty("hitParticles", true);

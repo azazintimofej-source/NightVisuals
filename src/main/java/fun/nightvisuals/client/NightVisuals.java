@@ -9,6 +9,7 @@ import fun.nightvisuals.event.impl.EventRender2D;
 import fun.nightvisuals.event.impl.EventRender3D;
 import fun.nightvisuals.event.impl.EventRenderWorld;
 import fun.nightvisuals.friend.FriendManager;
+import fun.nightvisuals.gui.AccessoriesScreen;
 import fun.nightvisuals.gui.CsGUI;
 import fun.nightvisuals.gui.HudSettingsOverlay;
 import fun.nightvisuals.hud.HudElement;
@@ -53,6 +54,7 @@ public class NightVisuals implements ClientModInitializer {
 
     public static NightVisuals instance;
     public static KeyBinding openGuiKey;
+    public static KeyBinding openAccessoriesKey;
     public static final boolean DEV_MODE = ProtectionProfile.isDevMode();
     public static final List<HudElement> hudElements = new ArrayList<>();
 
@@ -100,6 +102,11 @@ public class NightVisuals implements ClientModInitializer {
 
         openGuiKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 S.get(0), InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_RIGHT_SHIFT, S.get(1)
+        ));
+
+        openAccessoriesKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+                "key.nightvisuals.accessories", InputUtil.Type.KEYSYM,
+                GLFW.GLFW_KEY_RIGHT_CONTROL, "key.categories.nightvisuals"
         ));
 
         hudElements.add(new WatermarkElement());
@@ -233,6 +240,10 @@ public class NightVisuals implements ClientModInitializer {
 
             while (openGuiKey.wasPressed()) {
                 client.setScreen(new CsGUI());
+            }
+
+            while (openAccessoriesKey.wasPressed()) {
+                client.setScreen(new AccessoriesScreen());
             }
 
             if (client.currentScreen != null) return;

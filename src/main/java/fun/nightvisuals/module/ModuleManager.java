@@ -18,7 +18,7 @@ public class ModuleManager {
                 FullBright.class, Zoom.class, AutoSprint.class, ItemScroller.class,
                 ArmorHUD.class, TargetHUD.class, Trails.class, Potions.class,
                 Watermark.class, AspectRatio.class, ClientColor.class, ItemESP.class, ItemPhysics.class,
-                ChinaHat.class, TargetESP.class, HitParticles.class, JumpCircles.class,
+                ChinaHat.class, Accessories.class, TargetESP.class, HitParticles.class, JumpCircles.class,
                 Crosshair.class, Predictions.class, AutoRespawn.class, Cooldowns.class,
                 HotKeys.class, GuiParticles.class, NoRender.class, Optimization.class,
                 Animations.class, CommandRenamer.class,
